@@ -1,4 +1,5 @@
-<img width="1520" height="723" alt="image" src="https://github.com/user-attachments/assets/660601bb-914b-4d23-a5f3-53222eabdc4b" /># InvoiceIQ
+<img width="548" height="591" alt="Screenshot 2026-07-27 144250" src="https://github.com/user-attachments/assets/e509e921-605d-4c2a-8996-fe97b86b373e" />
+# InvoiceIQ
 
 AI-Powered Invoice Processing System
 
