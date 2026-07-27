@@ -1,142 +1,226 @@
-<img width="548" height="591" alt="Screenshot 2026-07-27 144250" src="https://github.com/user-attachments/assets/e509e921-605d-4c2a-8996-fe97b86b373e" />
-# InvoiceIQ
+# 🚀 InvoiceIQ
 
-AI-Powered Invoice Processing System
+> **AI-Powered Invoice Processing System**
+>
+> Extract structured invoice data from invoices using **OCR + LayoutLM + Machine Learning** with an interactive analytics dashboard.
 
-Extract structured invoice data using OCR + Machine Learning.
+---
 
-##Badges
+## 📸 Preview
 
-React
+### Landing Page
 
-Node.js
+<p align="center">
+<img src="https://github.com/user-attachments/assets/e509e921-605d-4c2a-8996-fe97b86b373e" width="900"/>
+</p>
 
-FastAPI
+---
 
-MongoDB
+## 🏆 Tech Badges
 
-Python
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
+![NodeJS](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python)
+![LayoutLM](https://img.shields.io/badge/LayoutLM-AI-blue?style=for-the-badge)
 
-LayoutLM
+---
 
-License
+# ✨ Features
 
-Version
+- 🔐 JWT Authentication
+- 📄 Invoice Upload
+- 🔍 OCR using Tesseract
+- 🤖 LayoutLM Data Extraction
+- 🧠 AI Insights
+- 📊 Analytics Dashboard
+- 🔎 Search & Filter
+- 📑 Pagination
+- ⚠️ Duplicate Invoice Detection
+- 🎯 Confidence Score
+- 🕒 Invoice History
+- ⚡ REST API
+- 📱 Fully Responsive UI
 
-<img width="1520" height="723" alt="image" src="https://github.com/user-attachments/assets/cc632f2d-20d5-4bf5-9035-6c4cb552dbfc" />
+---
 
+# 🏗️ System Architecture
 
-## Features
-JWT Authentication
+```text
+Invoice Upload
+      │
+      ▼
+ Tesseract OCR
+      │
+      ▼
+ LayoutLM Model
+      │
+      ▼
+ FastAPI (Python)
+      │
+      ▼
+ Node.js API
+      │
+      ▼
+ MongoDB
+      │
+      ▼
+ React Dashboard
+```
 
-OCR
+---
 
-LayoutLM Extraction
+# 🖥️ Application Screenshots
 
-AI Insights
+## 🔐 Authentication
 
-Analytics Dashboard
+### Login
 
-Search & Filter
+<img src="https://github.com/user-attachments/assets/81ad41e8-0ff7-4ce5-ad57-d8f350fa9574"/>
 
-Pagination
+---
 
-Duplicate Detection
+## 📊 Dashboard
 
-Confidence Score
+<img src="https://github.com/user-attachments/assets/ddbf8e09-9b6c-4423-9e52-7aee39842441"/>
 
-Invoice History
+<img src="https://github.com/user-attachments/assets/0ea489ce-918b-42de-8776-3f7f57e9b03b"/>
 
-REST API
+<img src="https://github.com/user-attachments/assets/c5f244d7-804a-4f90-8f79-8558e3f10019"/>
 
-Responsive UI
+<img src="https://github.com/user-attachments/assets/c84cda85-a10e-4b3f-86f3-0bc8ce96d47c"/>
 
-## Architecture
+---
 
-Invoice
+# 📤 Invoice Upload
 
-↓
+<img src="https://github.com/user-attachments/assets/eedf824d-4786-4fc7-8712-1dcce4a7a02e"/>
 
-OCR
+---
 
-↓
+# 📑 Invoice Management
 
-LayoutLM
+<img src="https://github.com/user-attachments/assets/2227fe77-6d67-4f42-b7e1-4b5cbc3b9bf4"/>
 
-↓
+<img src="https://github.com/user-attachments/assets/bfabe002-6688-4934-aef3-4ceab1a7f4d7"/>
 
-FastAPI
+---
 
-↓
+# 📈 Analytics Dashboard
 
-Node API
+<img src="https://github.com/user-attachments/assets/d37e95d8-593f-4d6d-821e-5453bd6033af"/>
 
-↓
+<img src="https://github.com/user-attachments/assets/1fe0ce45-b666-4f88-90ff-934169c7d866"/>
 
-MongoDB
+<img src="https://github.com/user-attachments/assets/1d8284f8-a652-4640-88ef-565fe4654028"/>
 
-↓
+---
 
-React Dashboard
+# 🤖 AI Insights
 
-##LOGIN and DASHBOARD  <img width="1536" height="723" alt="Screenshot 2026-07-27 142506" src="https://github.com/user-attachments/assets/81ad41e8-0ff7-4ce5-ad57-d8f350fa9574" />  <img width="1318" height="739" alt="Screenshot 2026-07-27 142628" src="https://github.com/user-attachments/assets/ddbf8e09-9b6c-4423-9e52-7aee39842441" />   <img width="1516" height="722" alt="Screenshot 2026-07-27 142729" src="https://github.com/user-attachments/assets/0ea489ce-918b-42de-8776-3f7f57e9b03b" /> <img width="1343" height="721" alt="Screenshot 2026-07-27 142753" src="https://github.com/user-attachments/assets/c5f244d7-804a-4f90-8f79-8558e3f10019" /> <img width="1521" height="728" alt="Screenshot 2026-07-27 142808" src="https://github.com/user-attachments/assets/c84cda85-a10e-4b3f-86f3-0bc8ce96d47c" />
+<img src="https://github.com/user-attachments/assets/9c14fbcd-30b5-4d92-8413-68a428409962"/>
 
- ##UPLOAD <img width="1515" height="720" alt="Screenshot 2026-07-27 142833" src="https://github.com/user-attachments/assets/eedf824d-4786-4fc7-8712-1dcce4a7a02e" />
+<img src="https://github.com/user-attachments/assets/cd521864-0def-433f-934a-ee7e890a1e7a"/>
 
- #Invoices <img width="1510" height="713" alt="Screenshot 2026-07-27 142859" src="https://github.com/user-attachments/assets/2227fe77-6d67-4f42-b7e1-4b5cbc3b9bf4" />
- <img width="1506" height="722" alt="Screenshot 2026-07-27 142932" src="https://github.com/user-attachments/assets/bfabe002-6688-4934-aef3-4ceab1a7f4d7" />
+<img src="https://github.com/user-attachments/assets/a4d2a3c0-2197-4772-8413-9cd9dadf9156"/>
 
-#Analytics <img width="1516" height="729" alt="Screenshot 2026-07-27 142946" src="https://github.com/user-attachments/assets/d37e95d8-593f-4d6d-821e-5453bd6033af" />
-<img width="1509" height="723" alt="Screenshot 2026-07-27 143000" src="https://github.com/user-attachments/assets/1fe0ce45-b666-4f88-90ff-934169c7d866" />
-<img width="1511" height="718" alt="Screenshot 2026-07-27 143014" src="https://github.com/user-attachments/assets/1d8284f8-a652-4640-88ef-565fe4654028" />
+---
 
-##AI_INSIGHTS
-<img width="1340" height="673" alt="Screenshot 2026-07-27 143050" src="https://github.com/user-attachments/assets/9c14fbcd-30b5-4d92-8413-68a428409962" />
-<img width="1510" height="724" alt="Screenshot 2026-07-27 143028" src="https://github.com/user-attachments/assets/cd521864-0def-433f-934a-ee7e890a1e7a" />
-<img width="1497" height="720" alt="Screenshot 2026-07-27 143104" src="https://github.com/user-attachments/assets/a4d2a3c0-2197-4772-8413-9cd9dadf9156" />
+# ⚙️ Tech Stack
 
-## Tech Stack
+| Layer | Technology |
+|--------|------------|
+| Frontend | React, Vite, Tailwind CSS |
+| Backend | Node.js, Express.js |
+| AI Service | Python, FastAPI, LayoutLM, Tesseract OCR |
+| Database | MongoDB |
+| Authentication | JWT |
+| Charts | Recharts |
+| Deployment | Coming Soon |
 
-| Layer          | Technology                       |
-| -------------- | -------------------------------- |
-| Frontend       | React, Vite, Tailwind            |
-| Backend        | Node.js, Express                 |
-| AI             | FastAPI, LayoutLM, Tesseract OCR |
-| Database       | MongoDB                          |
-| Authentication | JWT                              |
-| Deployment     | Coming Soon                      |
+---
 
+# 📡 REST API
 
+| Method | Endpoint | Description |
+|---------|----------|-------------|
+| POST | `/process` | Upload and process invoice |
+| GET | `/invoices` | Fetch all invoices |
+| PATCH | `/invoice/:id` | Update invoice |
+| DELETE | `/invoice/:id` | Delete invoice |
 
-##API Endpoints
+---
 
-POST /process
+# 🚀 Getting Started
 
-GET /invoices
+## Clone Repository
 
-PATCH /invoice/:id
+```bash
+git clone https://github.com/100rabheimer/InvoiceIQ.git
+```
 
-DELETE /invoice/:id
+```bash
+cd InvoiceIQ
+```
 
-##Future Roadmap
+---
 
-Upcoming Features
+## Install Frontend
 
-Cloud Deployment
+```bash
+cd client
+npm install
+npm run dev
+```
 
-PDF Preview
+---
 
-AWS S3 Storage
+## Install Backend
 
-Docker
+```bash
+cd server
+npm install
+npm start
+```
 
-CI/CD
+---
 
-Export CSV
+## Run AI Service
 
-Role Based Access
+```bash
+cd ai-service
 
+pip install -r requirements.txt
 
-##Author
-##Saurabh Pandey
-##github--https://github.com/100rabheimer
+uvicorn main:app --reload
+```
+
+---
+
+# 📌 Future Roadmap
+
+- ☁️ Cloud Deployment
+- 🐳 Docker Support
+- 📄 PDF Preview
+- ☁️ AWS S3 Storage
+- 🔄 CI/CD Pipeline
+- 📤 CSV Export
+- 👥 Role-Based Access Control
+- 📧 Email Notifications
+- 🌐 Multi-language OCR
+
+---
+
+# 👨‍💻 Author
+
+**Saurabh Pandey**
+
+GitHub: https://github.com/100rabheimer
+
+---
+
+## ⭐ Support
+
+If you found this project useful, consider giving it a **⭐ Star** on GitHub!
