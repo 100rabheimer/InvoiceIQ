@@ -1,42 +1,48 @@
-from paddleocr import PaddleOCR
+import pytesseract
+
+from PIL import Image
 
 
-print("Creating OCR engine...")
+# ==================================================
+# TESSERACT PATH
+# ==================================================
 
-
-ocr = PaddleOCR(
-    lang="en",
-
-    # Unnecessary document processing disable
-    use_doc_orientation_classify=False,
-    use_doc_unwarping=False,
-    use_textline_orientation=False,
-
-    # Windows CPU compatibility fix
-    enable_mkldnn=False,
-
-    # CPU threads limit
-    cpu_threads=4
+pytesseract.pytesseract.tesseract_cmd = (
+    r"C:\Program Files\Tesseract-OCR\tesseract.exe"
 )
 
 
-print("OCR engine ready!")
+# ==================================================
+# IMAGE PATH
+# ==================================================
+
+IMAGE_PATH = "test_invoice.jpg"
 
 
-image_path = r"C:\Users\shaur\Downloads\invoices4.jpg"
+# ==================================================
+# OPEN IMAGE
+# ==================================================
+
+image = Image.open(IMAGE_PATH)
+
+print("IMAGE OPENED SUCCESSFULLY")
+
+print("IMAGE SIZE:", image.size)
 
 
-print("Starting OCR...")
+# ==================================================
+# OCR
+# ==================================================
+
+text = pytesseract.image_to_string(image)
 
 
-result = ocr.predict(image_path)
+# ==================================================
+# PRINT RESULT
+# ==================================================
 
+print("\n========== OCR OUTPUT ==========\n")
 
-print("OCR completed!")
+print(text)
 
-
-for res in result:
-
-    print("\n================ OCR RESULT ================\n")
-
-    print(res)
+print("\n========== END ==========\n")
